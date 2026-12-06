@@ -132,3 +132,7 @@ Bu proje **MIT Lisansı** ile korunmaktadır. Detaylar için `LICENSE` dosyasın
 **⭐ Projeyi beğendiyseniz yıldız vermeyi unutmayın! ⭐**
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
