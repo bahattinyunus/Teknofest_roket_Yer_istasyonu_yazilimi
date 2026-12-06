@@ -81,7 +81,14 @@ Proje aşağıdaki Python kütüphanelerini kullanır (detaylar için `requireme
    ```bash
    python main.py
    ```
-   *(Alternatif olarak `python yeristasyonu.py`)*
+   Donanım olmadan gerçekçi uçuş simülasyonu ile test etmek için:
+   ```bash
+   python main.py --simulate
+   ```
+   Birim testlerini çalıştırmak için:
+   ```bash
+   python -m unittest discover -s tests -v
+   ```
 
 ## 🎯 Kullanım
 
@@ -92,10 +99,14 @@ Proje aşağıdaki Python kütüphanelerini kullanır (detaylar için `requireme
 ## 🗂️ Dosya Yapısı
 
 ```
-├── main.py                          # Ana uygulama dosyası
-├── yeristasyonu.py                  # Ana pencere UI mantığı
-├── bağlantı_penceresi.py           # Port ayarları mantığı
-├── data.py                          # Veri paketleme ve protokol
+├── main.py                          # Ana uygulama dosyası (--simulate destekli)
+├── yeristasyonu.py                  # Ana pencere UI tanımı
+├── bağlantı_penceresi.py            # Port ayarları UI tanımı
+├── bağlantı_penceresi_fonksiyon.py  # Port ayarları pencere mantığı
+├── data.py                          # TEKNOFEST 78-bayt paket kodlama/çözme ve checksum
+├── telemetry.py                     # Telemetri modeli, hız/apogee takibi ve CSV kayıtçı
+├── simulator.py                     # Fizik tabanlı donanımsız uçuş simülatörü
+├── tests/                           # Birim testleri (unittest)
 ├── assets/                          # Görsel varlıklar (Banner vb.)
 └── requirements.txt                 # Bağımlılık listesi
 ```

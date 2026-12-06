@@ -1,4 +1,7 @@
 PyQt5
+PyQtWebEngine
+pyqtgraph
 pyserial
+folium
 matplotlib
 numpy
