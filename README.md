@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-roket-yer-istasyonu`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -74,8 +78,8 @@ Proje aşağıdaki Python kütüphanelerini kullanır (detaylar için `requireme
 
 1. **Repoyu Klonlayın**:
    ```bash
-   git clone https://github.com/bahattinyunus/Teknofest_roket_Yer_istasyonu_yazilimi.git
-   cd Teknofest_roket_Yer_istasyonu_yazilimi
+   git clone https://github.com/bahattinyunus/teknofest-roket-yer-istasyonu.git
+   cd teknofest-roket-yer-istasyonu
    ```
 
 2. **Bağımlılıkları Yükleyin**:
